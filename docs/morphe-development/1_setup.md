@@ -35,8 +35,10 @@ Read the readme notes in https://github.com/morpheapp/morphe-patches-template fo
     ```
 
 > [!NOTE]
-> If the build fails due to authentication, you may need to authenticate to GitHub Packages.
-> Create a personal access tokens with the scope `read:packages` [here](https://github.com/settings/tokens/new?scopes=read:packages&description=Morphe) and add your token to ~/.gradle/gradle.properties. Create the file if it does not exist.
+> Building the patches template does not need a GitHub token. Its dependencies come from the Gradle Plugin Portal and Maven Central.
+>
+> Morphe Desktop still downloads some dependencies from GitHub Packages, which needs authentication even for public packages.
+> If building Morphe Desktop fails due to authentication, create a personal access token with the scope `read:packages` [here](https://github.com/settings/tokens/new?scopes=read:packages&description=Morphe) and add your token to ~/.gradle/gradle.properties. Create the file if it does not exist.
 >
 > Example `gradle.properties` file:
 >
@@ -161,7 +163,7 @@ Now that you have set up your development environment, verify that everything wo
 
 ## ⚠️ Troubleshoot your development environment
 
-- **Projects fail to build**: Ensure that you have the correct JDK version installed. Check the `JAVA_HOME` environment variable and the JDK version in IntelliJ IDEA. Make sure you are authenticated to GitHub Packages if the build fails due to authentication issues
+- **Projects fail to build**: Ensure that you have the correct JDK version installed. Check the `JAVA_HOME` environment variable and the JDK version in IntelliJ IDEA. If Morphe Desktop fails to build due to authentication issues, make sure you are authenticated to GitHub Packages as described above
 - **Run configuration fails**: Check the program arguments and working directory in the run configuration. Ensure that the paths are correct and up to date with the latest changes in the repositories
 - **Breakpoints are not hit**: Ensure that you are running the project in debug mode and that the paths are correct in the run configuration
 - **Dependencies are not resolved**: Make sure, the dependencies are published to the local Maven repository
