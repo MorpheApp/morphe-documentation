@@ -257,3 +257,22 @@ Morphe is not affiliated with ReVanced. Morphe was created by a team of former R
 ## 120. What is Morphe's privacy policy?
 
 The [website](https://morphe.software) uses [Umami](https://umami.is) and Google Analytics 4: No cookies, no advertising, no profiling, and no data is sold or shared. Morphe does not add analytics or data collection to any patched apps.
+
+## 121. How do I download videos or music with an external downloader?
+
+The `Downloads` patch can send videos and songs to a separate downloader app, such as [YTDLnis](https://ytdlnis.org) or [Seal](https://github.com/JunkFood02/Seal/releases/latest). Install the downloader app first, and make sure the `Downloads` patch is included when patching the app.
+
+For YouTube:
+
+1. Open `Settings > Morphe > Downloads`.
+2. Set `Download mode` to `External downloader`.
+3. Check `Downloader package name`. YTDLnis is selected by default; tap it to choose Seal or another installed downloader, or choose `Other` and enter its package name.
+4. Optionally enable `Show player overlay download button` to add a download button to the video player. `Quick download on tap` queues downloads in the background with YTDLnis or YTindir, and `Mark downloads as watched` adds downloaded videos to your watch history.
+
+For YT Music:
+
+1. Open `Settings > Morphe > Downloads`.
+2. Enable `Use external downloader for Download menu`.
+3. Check `Downloader package name` as above.
+
+After enabling it, tapping the download button in the patched app opens the external downloader with the link. If the downloader is not installed, or the package name is wrong, the patched app warns you that the app could not be found.
