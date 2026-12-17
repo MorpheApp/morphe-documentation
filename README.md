@@ -6,6 +6,7 @@ Collection of all Morphe documentation.
 ## 📖 Table of contents
 
 - [Troubleshooting and frequently asked questions](docs/morphe-resources/troubleshooting_questions.md)
+- [Common troubleshooting steps](docs/morphe-resources/troubleshooting-common-steps.md)
 
 &nbsp;
 ## Patching with Morphe

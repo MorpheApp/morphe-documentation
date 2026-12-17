@@ -1,5 +1,8 @@
 # Troubleshooting and Frequently asked questions
 
+> [!TIP]
+> Before reporting an issue, follow the [common troubleshooting steps](troubleshooting-common-steps.md), including how to find the patch or feature flag causing a problem.
+
 ## 4. YouTube Audio track menu is missing
 
 Ensure `Settings > Morphe > About` says "You are using the latest patches"
