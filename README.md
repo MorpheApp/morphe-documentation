@@ -7,6 +7,7 @@ Collection of all Morphe documentation.
 
 - [Troubleshooting and frequently asked questions](docs/morphe-resources/troubleshooting_questions.md)
 - [Common troubleshooting steps](docs/morphe-resources/troubleshooting-common-steps.md)
+- [Patch settings explained](docs/morphe-resources/patch-settings/README.md)
 
 &nbsp;
 ## Patching with Morphe
