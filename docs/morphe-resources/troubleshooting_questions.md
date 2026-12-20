@@ -214,6 +214,26 @@ To restore your settings, paste your settings into the same `Import / Export` te
 
 This covers the settings inside the patched app. Morphe Manager's own settings, patch selections, and signing keystore are backed up separately, see [Backing up Morphe and your keystore](https://github.com/MorpheApp/morphe-manager/blob/main/docs/backup-and-keystore.md).
 
+## 121. How do I find which patch causes a problem?
+
+If a patched app misbehaves, isolate the cause before reporting it:
+
+1. Repatch with **only** `GmsCore support` enabled and check whether the problem is still present.
+   - If it is gone, another patch causes it.
+   - If it is still present, the problem is likely the app version, the account, or the device, not a patch.
+2. Add patches back in groups (binary search): enable half of the remaining patches, repatch, and test.
+   Keep the half that reproduces the problem and repeat until one patch remains.
+3. If only some client-side A/B flags trigger it, open `Settings > Morphe > Miscellaneous > Debugging > Feature flags manager`.
+   Block all client-side boolean flags first, then re-enable them in groups (the manager also has a bisect action) to find the flag.
+4. Before reporting a patch bug, also try the generic steps:
+   - Clear the patched app's data (this removes its Morphe settings).
+   - Try a different YouTube/Google account.
+   - Patch the oldest supported app version.
+   - Turn on version spoofing.
+   - Repatch with the recommended app version and the latest patches.
+
+When reporting, include the patch name(s), the app and patch versions, the exact steps, and logs from [Capture logs](#116-capture-logs).
+
 ## 116. Capture logs 
 
 ### Using Morphe log collector website
